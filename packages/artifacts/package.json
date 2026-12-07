@@ -39,9 +39,9 @@
   },
   "devDependencies": {
     "@ai-dev-orchestrator/build-config": "workspace:*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/write-file-atomic": "^4.0.3",
-    "fast-check": "^4.10.3",
+    "fast-check": "^4.11.0",
     "vitest": "^4.1.11"
   }
 }
