@@ -458,10 +458,10 @@ importers:
         version: link:../utils
       '@hono/node-server':
         specifier: ^2.1.13
-        version: 2.1.13(hono@4.13.26)
+        version: 2.1.13(hono@5.0.5)
       hono:
-        specifier: ^4.13.26
-        version: 4.13.26
+        specifier: ^5.0.5
+        version: 5.0.5
       yaml:
         specifier: ^2.9.1
         version: 2.9.1
@@ -3785,9 +3785,9 @@ packages:
     resolution: {integrity: sha512-eyn4tCkC3kKevzvqd8cCxa2q32BRvWj9unB3+4X+2O1JYYuet+bOcKi5eSmnj/T4efffovvinVoYZa0qO/PgQw==}
     engines: {node: '>=20.0.0'}
 
-  hono@4.13.26:
-    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.5:
+    resolution: {integrity: sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw==}
+    engines: {node: '>=22.12.0'}
 
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
@@ -5555,9 +5555,9 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@hono/node-server@2.1.13(hono@4.13.26)':
+  '@hono/node-server@2.1.13(hono@5.0.5)':
     dependencies:
-      hono: 4.13.26
+      hono: 5.0.5
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -7931,7 +7931,7 @@ snapshots:
 
   highlight.js@11.13.0: {}
 
-  hono@4.13.26: {}
+  hono@5.0.5: {}
 
   hookified@1.15.1: {}
 
